@@ -1,5 +1,15 @@
 # Small Language Model from Scratch
 
+---
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+![Status](https://img.shields.io/badge/Status-Pretraining%20baseline-blue?style=flat-square)
+---
+
+
 A decoder-only Transformer trained on TinyStories in PyTorch. This project follows the full path from corpus preparation and BPE tokenization to pretraining, checkpointing, autoregressive inference and evaluation. The current baseline is the checkpoint at **step 750**, not a finished instruction-tuned model.
 
 ## 1. System architecture
